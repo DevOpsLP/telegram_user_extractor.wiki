@@ -13,7 +13,7 @@ Welcome to the Telegram Manager Wiki. Here you will find detailed documentation 
 ## Screenshots of Each Tab
 We have added screenshots for each tab of the application to provide a visual understanding of how the interface looks and works. These tabs include:
 - **Scrape Groups Tab**: This tab allows users to scrape data from Telegram groups.
-![Scrape groups tab](https://imgur.com/a/VIUwed6)
+![Scrape groups tab](https://i.imgur.com/Nip605G.png)
 - **Add Users Tab**: This tab facilitates adding users to specific Telegram groups or channels.
 ![Add Users Tab](https://imgur.com/a/o3FXovD)
 - **Add New Account Tab**: Here, users can add new Telegram accounts to the application.
